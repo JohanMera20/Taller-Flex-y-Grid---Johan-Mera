@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+nav {
+  background-color: rgba(123, 198, 199, 0.8);
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  flex: 1; /* Todos ocupan el mismo ancho */
+  border: 1px solid white; /* Línea que separa cada cuadrito */
+}
+
+.menu li a {
+  display: block;
+  padding: 15px;
+  text-align: center; /* Centra el texto */
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.menu li a:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+}
